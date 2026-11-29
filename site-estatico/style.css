@@ -808,3 +808,19 @@ body {
     font-size: 32px;
   }
 }
+
+.love-highlight {
+  font-size: 42px;
+  line-height: 1.2;
+  color: #315a9d;
+  font-weight: bold;
+  max-width: 350px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .love-highlight {
+    font-size: 42px;
+    max-width: 100%;
+  }
+}
